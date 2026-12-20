@@ -1,0 +1,15 @@
+# 年報 PDF、文獻與執行結果不上傳
+*.pdf
+樣本年報/
+輸出/
+文獻/
+參考資料/
+既有結果/
+_to_delete/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# 金鑰
+.env
+.streamlit/secrets.toml
