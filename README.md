@@ -6,7 +6,7 @@
 2. 用 LLM 依 Bingler et al. (2024) 網路附錄 C.1／C.3／C.4 的規則，逐句判斷「是否環境句 → 有沒有承諾 → 承諾具不具體」
 3. 算出公司的 cheap talk 指數：**CTI＝不具體的承諾句 ÷ 全部承諾句**（越高代表承諾裡空話越多）
 
-> 🎬 Demo 影片：[YouTube 連結：待補]
+> 🎬 專案介紹影片：https://youtu.be/0TgH3bqAGWk
 > 📚 文獻回顧（LLM Wiki）：開啟 GitHub Pages 後為 `https://<帳號>.github.io/annual-report-cti/wiki/`
 
 ## 為什麼做這個
@@ -23,7 +23,7 @@
 | ④ | 公司分數 CTI | `llm/CTI計算.py` | Bingler et al. (2024) 式 (1) |
 | ⑤ | 上傳 PDF 自動跑完的網頁 | `app.py`（Streamlit） | — |
 
-每一步用了哪篇文獻的哪一頁，詳見 [`wiki/wiki/pipeline/final-project-method.md`](wiki/wiki/pipeline/final-project-method.md)。
+每一步用了哪篇文獻的哪一頁，詳見 [`wiki/wiki/pipeline/final-project-method.md`](wiki/wiki/pipeline/final-project-method.md)；開發過程的討論、決策與問題，見 [`docs/開發紀錄.md`](docs/開發紀錄.md)。
 
 ### 判讀 prompt 的設計
 
@@ -78,6 +78,7 @@ setx GROQ_API_KEY "你的key"      :: 設一次，設完重開視窗；也可以
 │   ├── CTI計算.py          公司層級 CTI
 │   └── 公司名稱.csv
 ├── examples/              友達 2025 的判讀結果與 CTI
+├── docs/開發紀錄.md        開發過程的討論與決策
 └── wiki/                  文獻回顧 LLM Wiki（可用 GitHub Pages 瀏覽）
 ```
 
